@@ -1,13 +1,13 @@
 Here's an example run:  
 
-# python3 engrave_image.py   
+\# python3 engrave_image.py   
 Input image file (PNG/JPG): Marshall.png  
 Output G-code file: Marshall.gcode  
 Optional preview image output (leave blank to skip):   
 Select mode: photo (p) or text/logo (t, default auto detect):   
 Detected line art / text → using dithering mode  
-  
---- Optional custom tweaks ---  
+
+--- Optional custom tweaks ===  
 Cheat Sheet: Recommended ranges for Ender-3 S1 Pro 1.6W laser on wood  
 --------------------------------------------------------------  
 Horizontal step (mm per pixel): 0.08–0.10 (smaller = finer detail, slower)  
